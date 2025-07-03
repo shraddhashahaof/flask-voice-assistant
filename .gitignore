@@ -1,0 +1,25 @@
+# Environment variables
+# Never commit credentials, API keys, or secrets!
+.env
+
+# Python Virtual Environments
+# Ignore the venv folder for this project
+venv/
+# Also ignore other common names for virtual environments
+.venv/
+env/
+
+# Python generated files
+# This is the folder from your screenshot
+__pycache__/
+# Other common generated files
+*.pyc
+*.pyo
+*.pyd
+.project
+.pydevproject
+.settings/
+
+# OS-generated files
+.DS_Store
+Thumbs.db

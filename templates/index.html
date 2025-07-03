@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask Voice Assistant</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header"><h1>ADK Flask Voice Assistant </h1></div>
+        <div class="chat-messages" id="chat-messages">
+             <div class="message assistant">
+                <div class="message-header">
+                    <span class="message-icon">🤖</span>
+                    <strong>Assistant</strong>
+                </div>
+                <span>Hello! I'm your Voice Assistant. Click the microphone to begin.</span>
+             </div>
+        </div>
+        <div class="controls">
+            <button id="recordButton" title="Click to speak">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+            </button>
+            <div class="status-container">
+                <div class="spinner" id="spinner"></div>
+                <span id="status">Click to speak</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
