@@ -10,19 +10,21 @@ A web-based voice assistant that leverages the power of Google's Gemini, Speech-
 ### Project Structure
 ```
 flask-voice-assistant/
-├── static/                 # Contains static assets for the web frontend.
-│   ├── css/
-│   │   └── styles.css      # Defines the visual appearance of the chat interface.
-│   └── js/
-│       └── script.js       # Handles microphone recording and communication with the backend.
+├── root_agent/ # Contains the ADK agent definition.
+│ └── agent.py # Defines the core ADK agent powered by Gemini.
+├── static/ # Contains static assets for the web frontend.
+│ ├── css/
+│ │ └── styles.css # Defines the visual appearance of the chat interface.
+│ └── js/
+│ └── script.js # Handles microphone recording and communication with the backend.
 ├── templates/
-│   └── index.html          # The main HTML page for the chat application.
-├── .env                    # (User-created) Stores secret environment variables.
-├── .env.example            # Template showing which environment variables are needed.
-├── .gitignore              # Specifies files for Git to ignore (like .env and venv).
-├── README.md               # This file: Project documentation and setup instructions.
-├── requirements.txt        # Lists all required Python packages for the project.
-└── run.py                  # The main Flask application; runs the server and handles all logic.
+│ └── index.html # The main HTML page for the chat application.
+├── .env # (User-created) Stores secret environment variables.
+├── .env.example # Template showing which environment variables are needed.
+├── .gitignore # Specifies files for Git to ignore (like .env and venv).
+├── README.md # This file: Project documentation and setup instructions.
+├── requirements.txt # Lists all required Python packages for the project.
+└── run.py # The main Flask application; runs the server and handles all logic.
 ```
 
 ### System Architecture

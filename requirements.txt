@@ -4,3 +4,4 @@ google-generativeai
 google-cloud-aiplatform
 google-cloud-speech
 google-cloud-texttospeech
+google-adk
